@@ -16,7 +16,6 @@ function MovieCard({ movie:
                     <p className="year">{release_date ? release_date.split("-")[0] : "N/A"}</p>
                 </div>
             </div>
-
         </div>
     );
 }
